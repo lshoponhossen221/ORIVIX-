@@ -21,14 +21,14 @@ COD : 600
 ## GitHub থেকে চালু ও রিলিজ করার ধাপ
 
 1. github.com এ লগইন করে ডান উপরে **+ → New repository** চাপুন। নাম দিন `orivix-order-sheet`, **Public** বেছে **Create repository** চাপুন।
-2. নতুন পাতায় **uploading an existing file** লিংকে চাপুন। এই ফাইলগুলো একসাথে টেনে এনে ছেড়ে দিন: `index.html`, `manifest.webmanifest`, `icon-192.png`, `icon-512.png`, `Code.gs`, `README.md`। তারপর **Commit changes** চাপুন।
+2. নতুন পাতায় **uploading an existing file** লিংকে চাপুন। এই ফোল্ডারের সব ফাইল ও ফোল্ডার (`index.html`, `manifest.webmanifest`, `icons`, `apps-script`, `.nojekyll`) টেনে এনে ছেড়ে দিন। তারপর **Commit changes** চাপুন।
 3. **Settings → Pages** এ যান। **Source** এ **Deploy from a branch** বেছে **Branch: main** ও **/ (root)** ঠিক করে **Save** চাপুন।
 4. এক-দুই মিনিট পর একই পাতায় অ্যাপের লিংক দেখাবে, যেমন `https://আপনার-ইউজারনেম.github.io/orivix-order-sheet/`।
 5. রিলিজ করতে repository-র ডান পাশে **Releases → Create a new release** চাপুন। **Choose a tag** এ `v1.0.2` লিখে **Create new tag** চাপুন। Title দিন `Orivix Order Sheet v1.0.2`। নিচে `orivix-order-sheet-v1.0.2.zip` ফাইলটি টেনে ছেড়ে দিন, তারপর **Publish release** চাপুন।
 
 ## গুগল শিট জোড়া
 
-অ্যাপ খুলে **সেটআপ** ট্যাবের ধাপগুলো অনুসরণ করুন। কোডটি `Code.gs` ফাইলেও আছে।
+অ্যাপ খুলে **সেটআপ** ট্যাবের ধাপগুলো অনুসরণ করুন। কোডটি `apps-script/Code.gs` ফাইলেও আছে।
 
 প্রতিটি ফোন বা কম্পিউটারে Web app URL একবার করে বসাতে হয়। সবার জন্য একবারে ঠিক করতে চাইলে `index.html` খুলে এই লাইনে নিজের URL বসান, তারপর আবার আপলোড করুন:
 
